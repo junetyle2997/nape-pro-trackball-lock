@@ -1,0 +1,9 @@
+# Per-user registration data (hardware IDs of your own Nape Pro)
+*.ini
+
+# Editor / OS files
+*.swp
+*~
+.vscode/
+Thumbs.db
+desktop.ini
